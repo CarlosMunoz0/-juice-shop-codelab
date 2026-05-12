@@ -1,0 +1,13 @@
+---
+sourceLocationPrefix: C:\Users\carlo\Desktop\2026-01\Asistencia\codeql-codelab\juice-shop
+baselineLinesOfCode: 45185
+unicodeNewlines: true
+columnKind: utf16
+primaryLanguage: javascript
+creationMetadata:
+  sha: 7886bd52bcf14de1cc3e594ab54cc136b7db0145
+  cliVersion: 2.24.3
+  creationTime: 2026-03-12T02:25:22.549261200Z
+overlayDatabase: false
+overlayBaseDatabase: false
+finalised: true
